@@ -71,7 +71,7 @@ Once compiled, you can import the generated function into your server code and r
 
 ### 🔗 Ready to speed up your rendering?
 
-[![Get Engine](https://img.shields.io/badge/⚡_GET_ENGINE-0F0C29?style=for-the-badge&logoColor=white)](https://share.google/P0oPIexEosdMAqXbE)
+[![Get Engine](https://img.shields.io/badge/⚡_GET_ENGINE-0F0C29?style=for-the-badge&logoColor=white)](https://share.google/w1Gb1WGeVnSRNHOh5)
 
 </div>
 
@@ -99,7 +99,7 @@ The compiler also analyzes the template to determine which variables are require
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-302B63?style=for-the-badge&logoColor=white)](https://share.google/P0oPIexEosdMAqXbE)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-302B63?style=for-the-badge&logoColor=white)](https://share.google/w1Gb1WGeVnSRNHOh5)
 
 </div>
 
@@ -152,7 +152,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building faster today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/P0oPIexEosdMAqXbE)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/w1Gb1WGeVnSRNHOh5)
 
 <sub>Crafted with precision and ❤️ by the Otpl Template Engine community</sub>
 
